@@ -40,7 +40,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     'rest_framework',
-    'taxi_api'
+    'taxi_api',
 ]
 
 MIDDLEWARE = [
